@@ -1,0 +1,5 @@
+<div class="fruitlist_content">
+    @for(singlefruit of fruitlist; track singlefruit.name; let i = $index){
+    <app-singlefruit (fruitClicked)="addComment($event, i)" (click)="numLog(i)" [fruit]="singlefruit"></app-singlefruit>
+    }
+</div>
